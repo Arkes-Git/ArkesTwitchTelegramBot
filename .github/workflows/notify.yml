@@ -17,7 +17,7 @@ jobs:
       - run: python notify.py
         env:
           TELEGRAM_TOKEN: 5292646340:AAGbBJY7fMuF6gX0HmESlDkeWesEx1JG6CU
-          TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+          TELEGRAM_CHAT: -1001719385268
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
           TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
           TWITCH_USERS: ArkesPrime
